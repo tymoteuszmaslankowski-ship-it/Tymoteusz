@@ -1,0 +1,3250 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1250">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 15">
+<meta name=Originator content="Microsoft Word 15">
+<link rel=File-List href="zielona5_pliki/filelist.xml">
+<link rel=Edit-Time-Data href="zielona5_pliki/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Biuro Sprzeda�y DVME</o:Author>
+  <o:Template>Normal</o:Template>
+  <o:LastAuthor>Biuro Sprzeda�y DVME</o:LastAuthor>
+  <o:Revision>1</o:Revision>
+  <o:TotalTime>2</o:TotalTime>
+  <o:Created>2026-06-14T13:06:00Z</o:Created>
+  <o:LastSaved>2026-06-14T13:08:00Z</o:LastSaved>
+  <o:Pages>22</o:Pages>
+  <o:Words>2367</o:Words>
+  <o:Characters>14208</o:Characters>
+  <o:Lines>118</o:Lines>
+  <o:Paragraphs>33</o:Paragraphs>
+  <o:CharactersWithSpaces>16542</o:CharactersWithSpaces>
+  <o:Version>16.00</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]-->
+<link rel=themeData href="zielona5_pliki/themedata.thmx">
+<link rel=colorSchemeMapping href="zielona5_pliki/colorschememapping.xml">
+<!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackFormatting/>
+  <w:HyphenationZone>21</w:HyphenationZone>
+  <w:PunctuationKerning/>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:DoNotPromoteQF/>
+  <w:LidThemeOther>PL</w:LidThemeOther>
+  <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
+  <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SnapToGridInCell/>
+   <w:WrapTextWithPunct/>
+   <w:UseAsianBreakRules/>
+   <w:DontGrowAutofit/>
+   <w:SplitPgBreakAndParaMark/>
+   <w:EnableOpenTypeKerning/>
+   <w:DontFlipMirrorIndents/>
+   <w:OverrideTableStyleHps/>
+  </w:Compatibility>
+  <m:mathPr>
+   <m:mathFont m:val="Cambria Math"/>
+   <m:brkBin m:val="before"/>
+   <m:brkBinSub m:val="&#45;-"/>
+   <m:smallFrac m:val="off"/>
+   <m:dispDef/>
+   <m:lMargin m:val="0"/>
+   <m:rMargin m:val="0"/>
+   <m:defJc m:val="centerGroup"/>
+   <m:wrapIndent m:val="1440"/>
+   <m:intLim m:val="subSup"/>
+   <m:naryLim m:val="undOvr"/>
+  </m:mathPr></w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
+  DefSemiHidden="false" DefQFormat="false" DefPriority="99"
+  LatentStyleCount="376">
+  <w:LsdException Locked="false" Priority="0" QFormat="true" Name="Normal"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 1"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 2"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 3"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 4"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 5"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 6"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 7"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 8"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 9"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 9"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 1"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 2"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 3"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 4"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 5"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 6"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 7"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 8"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 9"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footnote text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="header"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footer"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index heading"/>
+  <w:LsdException Locked="false" Priority="35" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="caption"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="table of figures"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="envelope address"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="envelope return"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footnote reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="line number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="page number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="endnote reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="endnote text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="table of authorities"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="macro"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="toa heading"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 5"/>
+  <w:LsdException Locked="false" Priority="10" QFormat="true" Name="Title"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Closing"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Signature"/>
+  <w:LsdException Locked="false" Priority="1" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Default Paragraph Font"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Message Header"/>
+  <w:LsdException Locked="false" Priority="11" QFormat="true" Name="Subtitle"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Salutation"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Date"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text First Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text First Indent 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Note Heading"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Block Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Hyperlink"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="FollowedHyperlink"/>
+  <w:LsdException Locked="false" Priority="22" QFormat="true" Name="Strong"/>
+  <w:LsdException Locked="false" Priority="20" QFormat="true" Name="Emphasis"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Document Map"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Plain Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="E-mail Signature"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Top of Form"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Bottom of Form"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal (Web)"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Acronym"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Address"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Cite"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Code"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Definition"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Keyboard"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Preformatted"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Sample"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Typewriter"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Variable"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal Table"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation subject"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="No List"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Contemporary"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Elegant"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Professional"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Subtle 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Subtle 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Balloon Text"/>
+  <w:LsdException Locked="false" Priority="39" Name="Table Grid"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Theme"/>
+  <w:LsdException Locked="false" SemiHidden="true" Name="Placeholder Text"/>
+  <w:LsdException Locked="false" Priority="1" QFormat="true" Name="No Spacing"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 1"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" Name="Revision"/>
+  <w:LsdException Locked="false" Priority="34" QFormat="true"
+   Name="List Paragraph"/>
+  <w:LsdException Locked="false" Priority="29" QFormat="true" Name="Quote"/>
+  <w:LsdException Locked="false" Priority="30" QFormat="true"
+   Name="Intense Quote"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 1"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 1"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 2"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 2"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 2"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 3"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 3"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 3"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 4"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 4"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 4"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 5"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 5"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 5"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 6"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 6"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 6"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="19" QFormat="true"
+   Name="Subtle Emphasis"/>
+  <w:LsdException Locked="false" Priority="21" QFormat="true"
+   Name="Intense Emphasis"/>
+  <w:LsdException Locked="false" Priority="31" QFormat="true"
+   Name="Subtle Reference"/>
+  <w:LsdException Locked="false" Priority="32" QFormat="true"
+   Name="Intense Reference"/>
+  <w:LsdException Locked="false" Priority="33" QFormat="true" Name="Book Title"/>
+  <w:LsdException Locked="false" Priority="37" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Bibliography"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="TOC Heading"/>
+  <w:LsdException Locked="false" Priority="41" Name="Plain Table 1"/>
+  <w:LsdException Locked="false" Priority="42" Name="Plain Table 2"/>
+  <w:LsdException Locked="false" Priority="43" Name="Plain Table 3"/>
+  <w:LsdException Locked="false" Priority="44" Name="Plain Table 4"/>
+  <w:LsdException Locked="false" Priority="45" Name="Plain Table 5"/>
+  <w:LsdException Locked="false" Priority="40" Name="Grid Table Light"/>
+  <w:LsdException Locked="false" Priority="46" Name="Grid Table 1 Light"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark"/>
+  <w:LsdException Locked="false" Priority="51" Name="Grid Table 6 Colorful"/>
+  <w:LsdException Locked="false" Priority="52" Name="Grid Table 7 Colorful"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 1"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 1"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 1"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 2"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 2"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 2"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 3"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 3"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 3"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 4"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 4"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 5"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 5"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 5"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 6"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 6"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 6"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="46" Name="List Table 1 Light"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark"/>
+  <w:LsdException Locked="false" Priority="51" Name="List Table 6 Colorful"/>
+  <w:LsdException Locked="false" Priority="52" Name="List Table 7 Colorful"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 1"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 1"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 1"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 2"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 2"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 2"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 3"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 3"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 3"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 4"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 4"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 5"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 5"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 5"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 6"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 6"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 6"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Mention"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Smart Hyperlink"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Hashtag"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Unresolved Mention"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Smart Link"/>
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:238;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+@font-face
+	{font-family:Aptos;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:536871559 3 0 0 415 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+h1
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 1 Znak";
+	mso-style-next:Normalny;
+	margin-top:18.0pt;
+	margin-right:0cm;
+	margin-bottom:4.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:1;
+	font-size:20.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-weight:normal;}
+h2
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 2 Znak";
+	mso-style-next:Normalny;
+	margin-top:8.0pt;
+	margin-right:0cm;
+	margin-bottom:4.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:2;
+	font-size:16.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-weight:normal;}
+h3
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 3 Znak";
+	mso-style-next:Normalny;
+	margin-top:8.0pt;
+	margin-right:0cm;
+	margin-bottom:4.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:3;
+	font-size:14.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-weight:normal;}
+h4
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 4 Znak";
+	mso-style-next:Normalny;
+	margin-top:4.0pt;
+	margin-right:0cm;
+	margin-bottom:2.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:4;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-weight:normal;
+	font-style:italic;}
+h5
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 5 Znak";
+	mso-style-next:Normalny;
+	margin-top:4.0pt;
+	margin-right:0cm;
+	margin-bottom:2.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:5;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-weight:normal;}
+h6
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 6 Znak";
+	mso-style-next:Normalny;
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:6;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-weight:normal;
+	font-style:italic;}
+p.MsoHeading7, li.MsoHeading7, div.MsoHeading7
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 7 Znak";
+	mso-style-next:Normalny;
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:7;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoHeading8, li.MsoHeading8, div.MsoHeading8
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 8 Znak";
+	mso-style-next:Normalny;
+	margin:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:8;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#272727;
+	mso-themecolor:text1;
+	mso-themetint:216;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-style:italic;}
+p.MsoHeading9, li.MsoHeading9, div.MsoHeading9
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Nag��wek 9 Znak";
+	mso-style-next:Normalny;
+	margin:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:9;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#272727;
+	mso-themecolor:text1;
+	mso-themetint:216;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoTitle, li.MsoTitle, div.MsoTitle
+	{mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Tytu� Znak";
+	mso-style-next:Normalny;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:4.0pt;
+	margin-left:0cm;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoTitleCxSpFirst, li.MsoTitleCxSpFirst, div.MsoTitleCxSpFirst
+	{mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Tytu� Znak";
+	mso-style-next:Normalny;
+	mso-style-type:export-only;
+	margin:0cm;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoTitleCxSpMiddle, li.MsoTitleCxSpMiddle, div.MsoTitleCxSpMiddle
+	{mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Tytu� Znak";
+	mso-style-next:Normalny;
+	mso-style-type:export-only;
+	margin:0cm;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
+	{mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Tytu� Znak";
+	mso-style-next:Normalny;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:4.0pt;
+	margin-left:0cm;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
+	{mso-style-priority:11;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Podtytu� Znak";
+	mso-style-next:Normalny;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:14.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	letter-spacing:.75pt;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoQuote, li.MsoQuote, div.MsoQuote
+	{mso-style-priority:29;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Cytat Znak";
+	mso-style-next:Normalny;
+	margin-top:8.0pt;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	text-align:center;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	color:#404040;
+	mso-themecolor:text1;
+	mso-themetint:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-style:italic;}
+p.MsoIntenseQuote, li.MsoIntenseQuote, div.MsoIntenseQuote
+	{mso-style-priority:30;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Cytat intensywny Znak";
+	mso-style-next:Normalny;
+	margin-top:18.0pt;
+	margin-right:43.2pt;
+	margin-bottom:18.0pt;
+	margin-left:43.2pt;
+	text-align:center;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid #0F4761 .5pt;
+	mso-border-top-themecolor:accent1;
+	mso-border-top-themeshade:191;
+	mso-border-bottom-alt:solid #0F4761 .5pt;
+	mso-border-bottom-themecolor:accent1;
+	mso-border-bottom-themeshade:191;
+	padding:0cm;
+	mso-padding-alt:10.0pt 0cm 10.0pt 0cm;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;
+	font-style:italic;}
+span.MsoIntenseEmphasis
+	{mso-style-priority:21;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	font-style:italic;}
+span.MsoIntenseReference
+	{mso-style-priority:32;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	font-variant:small-caps;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	letter-spacing:.25pt;
+	font-weight:bold;}
+span.Nagwek1Znak
+	{mso-style-name:"Nag��wek 1 Znak";
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 1";
+	mso-ansi-font-size:20.0pt;
+	mso-bidi-font-size:20.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Nagwek2Znak
+	{mso-style-name:"Nag��wek 2 Znak";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 2";
+	mso-ansi-font-size:16.0pt;
+	mso-bidi-font-size:16.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Nagwek3Znak
+	{mso-style-name:"Nag��wek 3 Znak";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 3";
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Nagwek4Znak
+	{mso-style-name:"Nag��wek 4 Znak";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 4";
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	font-style:italic;}
+span.Nagwek5Znak
+	{mso-style-name:"Nag��wek 5 Znak";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 5";
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Nagwek6Znak
+	{mso-style-name:"Nag��wek 6 Znak";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 6";
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	font-style:italic;}
+span.Nagwek7Znak
+	{mso-style-name:"Nag��wek 7 Znak";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 7";
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;}
+span.Nagwek8Znak
+	{mso-style-name:"Nag��wek 8 Znak";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 8";
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#272727;
+	mso-themecolor:text1;
+	mso-themetint:216;
+	font-style:italic;}
+span.Nagwek9Znak
+	{mso-style-name:"Nag��wek 9 Znak";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Nag��wek 9";
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#272727;
+	mso-themecolor:text1;
+	mso-themetint:216;}
+span.TytuZnak
+	{mso-style-name:"Tytu� Znak";
+	mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:Tytu�;
+	mso-ansi-font-size:28.0pt;
+	mso-bidi-font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;}
+span.PodtytuZnak
+	{mso-style-name:"Podtytu� Znak";
+	mso-style-priority:11;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:Podtytu�;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	letter-spacing:.75pt;}
+span.CytatZnak
+	{mso-style-name:"Cytat Znak";
+	mso-style-priority:29;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:Cytat;
+	color:#404040;
+	mso-themecolor:text1;
+	mso-themetint:191;
+	font-style:italic;}
+span.CytatintensywnyZnak
+	{mso-style-name:"Cytat intensywny Znak";
+	mso-style-priority:30;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Cytat intensywny";
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	font-style:italic;}
+span.SpellE
+	{mso-style-name:"";
+	mso-spl-e:yes;}
+span.GramE
+	{mso-style-name:"";
+	mso-gram-e:yes;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
+.MsoPapDefault
+	{mso-style-type:export-only;
+	margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:70.85pt 70.85pt 70.85pt 70.85pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:Standardowy;
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin-top:0cm;
+	mso-para-margin-right:0cm;
+	mso-para-margin-bottom:8.0pt;
+	mso-para-margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1026"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=PL style='tab-interval:35.4pt;word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE <span class=SpellE>html</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal>&lt;<span class=SpellE>html</span> <span class=SpellE>lang</span>=&quot;<span
+class=SpellE>pl</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal>&lt;<span class=SpellE>head</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;meta <span
+class=SpellE>charset</span>=&quot;UTF-8&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;meta <span
+class=SpellE>name</span>=&quot;<span class=SpellE>viewport</span>&quot; <span
+class=SpellE>content</span>=&quot;<span class=SpellE>width</span>=<span
+class=SpellE>device-width</span>, <span class=SpellE>initial-scale</span>=1.0&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;<span
+class=SpellE>title</span>&gt;Zielona 5 - Mieszkania i apartamenty przy ulicy
+Piotrkowskiej&lt;/<span class=SpellE>title</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;link <span
+class=SpellE>rel</span>=&quot;<span class=SpellE>preconnect</span>&quot; <span
+class=SpellE>href</span>=&quot;https://fonts.googleapis.com&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;link <span
+class=SpellE>rel</span>=&quot;<span class=SpellE>preconnect</span>&quot; <span
+class=SpellE>href</span>=&quot;https://fonts.gstatic.com&quot; <span
+class=SpellE>crossorigin</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;link
+href=&quot;<span class=GramE>https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..</span>700&amp;family=Plus+Jakarta+<span
+class=GramE>Sans:wght</span>@300;400;500;600;700&amp;display=swap&quot; <span
+class=SpellE>rel</span>=&quot;<span class=SpellE>stylesheet</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;link <span
+class=SpellE>rel</span>=&quot;<span class=SpellE>stylesheet</span>&quot;
+href=&quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;style&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* --- G��WNE
+KOLORY I USTAWIENIA --- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>:<span class=SpellE>root</span></span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>primary-color</span>: #1b4332; /* Elegancka, g��boka ziele�
+kamieniczna */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>primary-light</span>: #2d6a4f;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>accent-color</span>: #cda<span class=GramE>250;<span
+style='mso-spacerun:yes'>� </span>/</span>* Wyrafinowane matowe z�oto */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>accent-hover</span>: #b88f3c;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>text-dark</span>: #222222;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>text-muted</span>: #555555;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>bg-light</span>: #fdfbf<span class=GramE>7;<span
+style='mso-spacerun:yes'>�� </span></span><span
+style='mso-spacerun:yes'>���</span>/* Ciep�e, presti�owe t�o (�amana biel) */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>bg-white</span>: #ffffff;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>shadow</span>: 0 10px 30px <span class=SpellE><span class=GramE>rgba</span></span><span
+class=GramE>(</span>0,0,0,0.05);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>--<span
+class=SpellE>transition</span>: <span class=SpellE>all</span> 0.3s <span
+class=SpellE>cubic-<span class=GramE>bezier</span></span><span class=GramE>(</span>0.25,
+0.8, 0.25, 1);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>* {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin</span>: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-sizing</span>: <span class=SpellE>border-box</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=SpellE>html</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>scroll-behavior</span>: <span class=SpellE>smooth</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>body {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font</span>-family: 'Plus <span class=SpellE>Jakarta</span> Sans',
+<span class=SpellE>sans-serif</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>text-dark</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-light</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>line-height</span>: 1.7;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>h1, h2, h3, h4
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font</span>-family: '<span class=SpellE>Playfair</span> Display', <span
+class=SpellE>serif</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-weight</span>: 700;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>line-height</span>: 1.3;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>a {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>text-decoration</span>: <span class=SpellE>none</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE>inherit</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transition</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>transition</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* ---
+NAWIGACJA (G�RNY PASEK) --- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>navbar</span></span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>position</span>: <span class=SpellE>fixed</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>top: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>left</span>: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>width</span>: 100%;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>rgba</span></span><span
+class=GramE>(</span>27, 67, 50, 0.98);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-white</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 1.2rem 10%;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>flex</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>justify-content</span>: <span class=SpellE>space-between</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>align-items</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>z-index:
+1000;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-shadow</span>: 0 4px 20px <span class=SpellE><span
+class=GramE>rgba</span></span><span class=GramE>(</span>0,0,0,0.1);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>backdrop-filter</span>: <span class=SpellE>blur</span>(10px);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.logo</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.6rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-weight</span>: 700;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>letter-spacing</span>: 1px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.logo</span> <span class=SpellE>span</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>.<span
+class=SpellE>nav-links</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>flex</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>list-style: <span class=SpellE>none</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>gap:
+2.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>.<span
+class=SpellE>nav-links</span> a {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 0.95rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-weight</span>: 500;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>letter-spacing</span>: 0.5px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>opacity</span>: 0.9;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>position</span>: <span class=SpellE>relative</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>.<span
+class=SpellE>nav-links</span> <span class=GramE>a::</span>after {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>content</span>: '';<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>position</span>: <span class=SpellE>absolute</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>bottom</span>: -5px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>left</span>: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>width</span>: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>height</span>: 2px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transition</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>transition</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>.<span
+class=SpellE>nav-links</span> <span class=GramE>a:hover</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>opacity</span>: 1;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>.<span
+class=SpellE>nav-links</span> <span class=GramE>a:hover::</span>after {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>width</span>: 100%;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* --- SEKCJA
+G��WNA (HERO) --- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.hero</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>height</span>: 100vh;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>/* Poni�ej
+wklejamy nazw� Twojego zdj�cia z t�a. Opcjonalnie zmie� .jpg na w�a�ciwy format
+*/<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background</span>: <span class=SpellE>linear</span>-<span
+class=GramE>gradient(<span class=SpellE>rgba</span>(</span>0, 0, 0, 0.55), <span
+class=SpellE><span class=GramE>rgba</span></span><span class=GramE>(</span>0,
+0, 0, 0.55)), <span class=SpellE>url</span>('IMG_20260610_122503722_HDR.jpg') <span
+class=SpellE>center</span>/<span class=SpellE>cover</span> no-<span
+class=SpellE>repeat</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>flex</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>align-items</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>justify-content</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>text-align</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 0 1rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-white</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 2rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.hero</span>-<span class=SpellE>content</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>max-<span
+class=SpellE>width</span>: 950px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>animation</span>: <span class=SpellE>fadeIn</span> 1.2s <span
+class=SpellE>ease</span>-out;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.hero</span> h1 {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 3.8rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 1.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>text-shadow</span>: 2px <span class=SpellE>2px</span> 10px <span
+class=SpellE><span class=GramE>rgba</span></span><span class=GramE>(</span>0,0,0,0.3);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.hero</span> p {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.4rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-weight</span>: 300;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>max-<span
+class=SpellE>width</span>: 800px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin</span>: 0 auto 2.5rem auto;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>opacity</span>: 0.95;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>line-height</span>: 1.6;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>btn</span></span><span class=SpellE>-cta</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>inline-block</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>text-dark</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 1.1rem 2.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.05rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-weight</span>: 600;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>-radius: 30px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-shadow</span>: 0 5px 15px <span class=SpellE><span
+class=GramE>rgba</span></span><span class=GramE>(</span>205, 162, 80, 0.3);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>text-transform</span>: <span class=SpellE>uppercase</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>letter-spacing</span>: 1px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>btn</span></span><span class=SpellE>-<span
+class=GramE>cta:hover</span></span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-hover</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-white</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transform</span>: <span class=SpellE>translateY</span>(-3px);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-shadow</span>: 0 8px 25px <span class=SpellE><span
+class=GramE>rgba</span></span><span class=GramE>(</span>205, 162, 80, 0.4);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* --- WSP�LNE
+STYLE DLA SEKCJI --- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=SpellE>section</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 6rem 10%;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>section</span></span><span class=SpellE>-header</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>text-align</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 4rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>section</span></span><span class=SpellE>-header</span>
+h2 {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 2.6rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>primary-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>position</span>: <span class=SpellE>relative</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>inline-block</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding-bottom</span>: 1rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>section</span></span><span class=SpellE>-header</span>
+h<span class=GramE>2::</span><span class=SpellE>after</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>content</span>: '';<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>position</span>: <span class=SpellE>absolute</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>bottom</span>: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>left</span>: 50%;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transform</span>: <span class=SpellE><span class=GramE>translateX</span></span><span
+class=GramE>(</span>-50%);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>width</span>: 70px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>height</span>: 3px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* --- O
+INWESTYCJI --- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-grid</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>grid</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>grid-template-columns</span>: <span class=SpellE><span
+class=GramE>repeat</span></span><span class=GramE>(</span>auto-<span
+class=SpellE>fit</span>, <span class=SpellE><span class=GramE>minmax</span></span><span
+class=GramE>(</span>300px, 1fr));<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>gap:
+2.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-card</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-white</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 3rem 2rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>-radius: 12px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-shadow</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>shadow</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>-top: 4px solid <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>primary-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transition</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>transition</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-<span
+class=GramE>card:hover</span></span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transform</span>: <span class=SpellE>translateY</span>(-5px);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-shadow</span>: 0 15px 35px <span class=SpellE><span
+class=GramE>rgba</span></span><span class=GramE>(</span>0,0,0,0.08);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-<span
+class=GramE>card</span></span><span class=GramE> .<span class=SpellE>icon</span></span><span
+class=SpellE>-wrapper</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>width</span>: 60px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>height</span>: 60px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>rgba</span></span><span
+class=GramE>(</span>27, 67, 50, 0.08);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>primary-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>-radius: 50%;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>flex</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>align-items</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>justify-content</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.6rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 1.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-card</span>
+h3 {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.4rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>primary-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 1rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-card</span>
+p {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>text-muted</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-card</span>
+ul {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>list-style: <span class=SpellE>none</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin</span>-top: 0.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-card</span>
+ul li {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>position</span>: <span class=SpellE>relative</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding-left</span>: 1.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 0.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>text-muted</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>about</span></span><span class=SpellE>-card</span>
+ul <span class=GramE>li::</span><span class=SpellE>before</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>content</span>: '�';<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>position</span>: <span class=SpellE>absolute</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>left</span>: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>top: -4px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* --- RZUTY I
+CENY --- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>pricing</span></span><span class=SpellE>-section</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-white</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>pricing</span></span><span class=SpellE>-block</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>pricing</span></span><span class=SpellE>-<span
+class=GramE>block:last</span>-child</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 0;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>block</span></span><span class=SpellE>-title</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.8rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>primary-light</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 2rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border-left</span>: 5px solid <span class=SpellE><span
+class=GramE>var</span></span><span class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding-left</span>: 1rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>pricing</span></span><span class=SpellE>-grid</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>grid</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>grid-template-columns</span>: <span class=SpellE><span
+class=GramE>repeat</span></span><span class=GramE>(</span>auto-<span
+class=SpellE>fit</span>, <span class=SpellE><span class=GramE>minmax</span></span><span
+class=GramE>(</span>220px, 1fr));<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>gap:
+1.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 3rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>price</span></span><span class=SpellE>-card</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-light</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>: 1px solid #eee;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 1.8rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>-radius: 8px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>text-align</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transition</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>transition</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>price</span></span><span class=SpellE>-<span
+class=GramE>card:hover</span></span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: #fff;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-shadow</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>shadow</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>price</span></span><span class=SpellE>-<span
+class=GramE>card</span></span><span class=GramE> .<span class=SpellE>size</span></span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.4rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-weight</span>: 700;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>primary-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 0.5rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>price</span></span><span class=SpellE>-<span
+class=GramE>card</span></span><span class=GramE> .<span class=SpellE>price</span></span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.25rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-weight</span>: 600;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-hover</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>floor</span></span>-plan-<span class=SpellE>img</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>width</span>: 100%;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>max-<span
+class=SpellE>width</span>: 900px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin</span>: 0 auto;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>block</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>-radius: 8px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-shadow</span>: 0 5px 25px <span class=SpellE><span
+class=GramE>rgba</span></span><span class=GramE>(</span>0,0,0,0.08);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>: 1px solid #eaeaea;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transition</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>transition</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>floor</span></span><span class=SpellE>-plan-<span
+class=GramE>img:hover</span></span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>transform</span>: <span class=SpellE><span class=GramE>scale</span></span><span
+class=GramE>(</span>1.01);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* --- KONTAKT
+--- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>contact</span></span><span class=SpellE>-section</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>primary-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-white</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>text-align</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>contact</span></span><span class=SpellE>-<span
+class=GramE>section</span></span><span class=GramE> .<span class=SpellE>section</span></span><span
+class=SpellE>-header</span> h2 {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>bg-white</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>contact</span></span><span class=SpellE>-box</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>max-<span
+class=SpellE>width</span>: 600px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin</span>: 0 auto;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: <span class=SpellE><span class=GramE>rgba</span></span><span
+class=GramE>(</span>255, 255, 255, 0.05);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 3.5rem 2rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>-radius: 12px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>: 1px solid <span class=SpellE><span class=GramE>rgba</span></span><span
+class=GramE>(</span>255, 255, 255, 0.1);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>box-shadow</span>: 0 20px 40px <span class=SpellE><span
+class=GramE>rgba</span></span><span class=GramE>(</span>0,0,0,0.2);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>contact</span></span><span class=SpellE>-box</span>
+h3 {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 2rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 2rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>letter-spacing</span>: 0.5px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>contact</span></span><span class=SpellE>-item</span>
+{<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>margin-bottom</span>: 1.8rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.25rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>display: <span
+class=SpellE>flex</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>align-items</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>justify-content</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>gap: 1rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>contact</span></span><span class=SpellE>-item</span>
+i {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 1.4rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>width</span>: 30px;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=GramE>.<span class=SpellE>contact</span></span><span class=SpellE>-item</span>
+<span class=GramE>a:hover</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>var</span></span><span
+class=GramE>(</span>--<span class=SpellE>accent-color</span>);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* --- STOPKA
+--- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span><span
+class=SpellE>footer</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>background-color</span>: #112a20;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>color</span>: <span class=SpellE><span class=GramE>rgba</span></span><span
+class=GramE>(</span>255,255,255,0.6);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>text-align</span>: <span class=SpellE>center</span>;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>padding</span>: 2rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>font-size</span>: 0.9rem;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>border</span>-top: 1px solid <span class=SpellE><span class=GramE>rgba</span></span><span
+class=GramE>(</span>255,255,255,0.05);<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* ---
+ANIMACJE --- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>@keyframes <span
+class=SpellE>fadeIn</span> {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>from <span
+class=GramE>{ <span class=SpellE>opacity</span></span>: 0; <span class=SpellE>transform</span>:
+<span class=SpellE>translateY</span>(20px)<span class=GramE>; }</span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>to <span
+class=GramE>{ <span class=SpellE>opacity</span></span>: 1; <span class=SpellE>transform</span>:
+<span class=SpellE><span class=GramE>translateY</span></span><span class=GramE>(</span>0)<span
+class=GramE>; }</span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>/* --- WIDOK
+MOBILNY --- */<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>@media (max-<span
+class=SpellE>width</span>: 768px) {<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=GramE>.<span class=SpellE>navbar</span></span> <span class=GramE>{ <span
+class=SpellE>padding</span></span>: 1rem 5%<span class=GramE>; }</span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>.<span
+class=SpellE>nav-links</span> <span class=GramE>{ display</span>: <span
+class=SpellE>none</span><span class=GramE>; }</span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=GramE>.hero</span> h1 <span class=GramE>{ <span class=SpellE>font</span></span><span
+class=SpellE>-size</span>: 2.4rem<span class=GramE>; }</span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=GramE>.hero</span> p <span class=GramE>{ <span class=SpellE>font</span></span><span
+class=SpellE>-size</span>: 1.1rem<span class=GramE>; }</span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=SpellE>section</span> <span class=GramE>{ <span class=SpellE>padding</span></span>:
+4rem 5%<span class=GramE>; }</span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><span
+class=GramE>.<span class=SpellE>section</span></span><span class=SpellE>-header</span>
+h2 <span class=GramE>{ <span class=SpellE>font</span></span><span class=SpellE>-size</span>:
+2rem<span class=GramE>; }</span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>}<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;/style&gt;<o:p></o:p></p>
+
+<p class=MsoNormal>&lt;/<span class=SpellE>head</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal>&lt;body&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;<span
+class=SpellE>nav</span> <span class=SpellE>class</span>=&quot;<span
+class=SpellE>navbar</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;logo&quot;&gt;Zielona&lt;<span class=SpellE>span</span>&gt;5&lt;/<span
+class=SpellE>span</span>&gt;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;ul <span
+class=SpellE>class</span>=&quot;<span class=SpellE>nav-links</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;li&gt;&lt;a <span class=SpellE>href</span>=&quot;#o-inwestycji&quot;&gt;O
+inwestycji&lt;/a&gt;&lt;/li&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;li&gt;&lt;a <span class=SpellE>href</span>=&quot;#cennik&quot;&gt;Rzuty
+i Ceny&lt;/a&gt;&lt;/li&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;li&gt;&lt;a <span class=SpellE>href</span>=&quot;#kontakt&quot;&gt;Kontakt&lt;/a&gt;&lt;/li&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/ul&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;/<span
+class=SpellE>nav</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;<span
+class=SpellE>header</span> <span class=SpellE>class</span>=&quot;hero&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;hero-<span class=SpellE>content</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;h1&gt;Mieszkania i apartamenty przy ulicy Piotrkowskiej&lt;/h1&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;p&gt;Zamieszkaj lub zarabiaj na wynajmie w eleganckiej, zabytkowej
+kamienicy w stylu wielkomiejskim&lt;/p&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;a <span
+class=SpellE>href</span>=&quot;#cennik&quot; <span class=SpellE>class</span>=&quot;<span
+class=SpellE>btn-cta</span>&quot;&gt;Rzuty i Ceny&lt;/a&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;/<span
+class=SpellE>header</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;<span
+class=SpellE>section</span> id=&quot;o-inwestycji&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>section-header</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;h2&gt;O Inwestycji&lt;/h2&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>about-grid</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>about-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>icon-wrapper</span>&quot;&gt;&lt;i
+<span class=SpellE>class</span>=&quot;fa-solid fa-map-<span class=SpellE>location</span>-<span
+class=SpellE>dot</span>&quot;&gt;&lt;/i&gt;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;h3&gt;Doskona�a Lokalizacja&lt;/h3&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;p&gt;�cis�e Centrum �odzi, przy legendarnej ��dzkiej ulicy � &lt;<span
+class=SpellE>strong</span>&gt;ul. Piotrkowskiej&lt;/<span class=SpellE>strong</span>&gt;
+oraz bezpo�rednio przy nowopowstaj�cym przystanku ��dzkiego <span class=GramE>metra.&lt;</span>/p&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>about-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>icon-wrapper</span>&quot;&gt;&lt;i
+<span class=SpellE>class</span>=&quot;fa-solid fa-<span class=SpellE>vector</span>-<span
+class=SpellE>square</span>&quot;&gt;&lt;/i&gt;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;h3&gt;Przemy�lane Uk�ady&lt;/h3&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;p&gt;&lt;<span class=SpellE>strong</span>&gt;Front:&lt;/<span
+class=SpellE>strong</span>&gt; 127 m&sup2;, 138 m&sup2;, 153 m&sup2; � idealne
+na kancelarie, biuro architekta lub luksusowy apartament do <span class=GramE>zamieszkania.&lt;</span>/p&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��������������� </span>&lt;p
+style=&quot;<span class=SpellE>margin</span>-top: 0.5rem;&quot;&gt;&lt;<span
+class=SpellE>strong</span>&gt;Oficyna:&lt;/<span class=SpellE>strong</span>&gt;
+15 m&sup2;, 18 m&sup2;, 20 m&sup2;, 23 m&sup2;, 30 m&sup2;, 60 m&sup2;, 88
+m&sup2; � znakomite do cel�w inwestycyjnych pod <span class=GramE>wynajem.&lt;</span>/p&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>about-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>icon-wrapper</span>&quot;&gt;&lt;i
+<span class=SpellE>class</span>=&quot;fa-solid fa-<span class=SpellE>building</span>-<span
+class=SpellE>shield</span>&quot;&gt;&lt;/i&gt;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;h3&gt;Standard Wyko�czenia&lt;/h3&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;ul&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;li&gt;Kompleksowy remont klatki schodowej&lt;/li&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;li&gt;Wymiana wszystkich instalacji (elektryczna, <span
+class=SpellE>wod-kan</span>, <span class=GramE>CO)&lt;</span>/li&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;li&gt;Nowy dach i marmurowe schody&lt;/li&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;li&gt;Wzmocnienie strop�w zako�czone wylewkami i stropy
+Kleina&lt;/li&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/ul&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;/<span
+class=SpellE>section</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;<span
+class=SpellE>section</span> id=&quot;cennik&quot; <span class=SpellE>class</span>=&quot;<span
+class=SpellE>pricing-section</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>section-header</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;h2&gt;Rzuty i Ceny&lt;/h2&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>pricing-block</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;h3 <span
+class=SpellE>class</span>=&quot;<span class=SpellE>block-title</span>&quot;&gt;Lokale
+Inwestycyjne (Oficyna)&lt;/h3&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>pricing-grid</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>size</span>&quot;&gt;15
+m&sup2;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price</span>&quot;&gt;100
+500 z�&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>size</span>&quot;&gt;18,39
+m&sup2;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price</span>&quot;&gt;123
+200 z�&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>size</span>&quot;&gt;20,79
+m&sup2;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price</span>&quot;&gt;139
+200 z�&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>size</span>&quot;&gt;23,35
+m&sup2;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price</span>&quot;&gt;156
+400 z�&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>size</span>&quot;&gt;30,1
+m&sup2;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price</span>&quot;&gt;201
+600 z�&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;<span
+class=SpellE>img</span> <span class=SpellE>class</span>=&quot;<span
+class=SpellE>floor</span>-plan-<span class=SpellE>img</span>&quot; <span
+class=SpellE>src</span>=&quot;Rzuty kawalerek bez napisu.jpg&quot;
+alt=&quot;Rzuty kawalerek&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>pricing-block</span>&quot;
+style=&quot;<span class=SpellE>margin</span>-top: 6rem;&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;h3 <span
+class=SpellE>class</span>=&quot;<span class=SpellE>block-title</span>&quot;&gt;Apartamenty
+i Lokale Reprezentacyjne (Front)&lt;/h3&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>pricing-grid</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>size</span>&quot;&gt;127,6
+m&sup2;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price</span>&quot;&gt;752
+840 z�&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>size</span>&quot;&gt;138,67
+m&sup2;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price</span>&quot;&gt;818
+153 z�&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price-card</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>size</span>&quot;&gt;153,32
+m&sup2;&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�������������������
+</span>&lt;div <span class=SpellE>class</span>=&quot;<span class=SpellE>price</span>&quot;&gt;904
+588 z�&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>���������������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;<span
+class=SpellE>img</span> <span class=SpellE>class</span>=&quot;<span
+class=SpellE>floor</span>-plan-<span class=SpellE>img</span>&quot; <span
+class=SpellE>src</span>=&quot;Rzuty frontu.jpg&quot; alt=&quot;Rzuty
+frontu&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;/<span
+class=SpellE>section</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;<span
+class=SpellE>section</span> id=&quot;kontakt&quot; <span class=SpellE>class</span>=&quot;<span
+class=SpellE>contact-section</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>section-header</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;h2&gt;Skontaktuj si� z Nami&lt;/h2&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>contact-box</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;h3&gt;Tymoteusz <span class=SpellE>Ma�lankowski</span>&lt;/h3&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>contact-item</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��������������� </span>&lt;i <span
+class=SpellE>class</span>=&quot;fa-solid fa-<span class=SpellE>phone</span>&quot;&gt;&lt;/i&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��������������� </span>&lt;a <span
+class=SpellE>href</span>=&quot;tel:604596727&quot;&gt;604 596 727&lt;/a&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span><o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>����������� </span>&lt;div <span
+class=SpellE>class</span>=&quot;<span class=SpellE>contact-item</span>&quot;&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��������������� </span>&lt;i <span
+class=SpellE>class</span>=&quot;fa-solid fa-<span class=SpellE>envelope</span>&quot;&gt;&lt;/i&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��������������� </span>&lt;a
+href=&quot;mailto:tymoteuszmaslankowski@wp.pl&quot;&gt;tymoteuszmaslankowski@wp.pl&lt;/a&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>�����������
+</span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;/div&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;/<span
+class=SpellE>section</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;<span
+class=SpellE>footer</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>������� </span>&lt;p&gt;&amp;<span
+class=SpellE>copy</span>; 2026 www.zielona5.pl | Wszelkie prawa <span
+class=GramE>zastrze�one.&lt;</span>/p&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><span style='mso-spacerun:yes'>��� </span>&lt;/<span
+class=SpellE>footer</span>&gt;<o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal>&lt;/body&gt;<o:p></o:p></p>
+
+<p class=MsoNormal>&lt;/<span class=SpellE>html</span>&gt;</p>
+
+<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shapetype
+ id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
+ path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+ <v:stroke joinstyle="miter"/>
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+  <v:f eqn="sum @0 1 0"/>
+  <v:f eqn="sum 0 0 @1"/>
+  <v:f eqn="prod @2 1 2"/>
+  <v:f eqn="prod @3 21600 pixelWidth"/>
+  <v:f eqn="prod @3 21600 pixelHeight"/>
+  <v:f eqn="sum @0 0 1"/>
+  <v:f eqn="prod @6 1 2"/>
+  <v:f eqn="prod @7 21600 pixelWidth"/>
+  <v:f eqn="sum @8 21600 0"/>
+  <v:f eqn="prod @7 21600 pixelHeight"/>
+  <v:f eqn="sum @10 21600 0"/>
+ </v:formulas>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+ <o:lock v:ext="edit" aspectratio="t"/>
+</v:shapetype><v:shape id="Obraz_x0020_2" o:spid="_x0000_i1026" type="#_x0000_t75"
+ style='width:453.75pt;height:535.5pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="zielona5_pliki/image001.png" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=605 height=714
+src="zielona5_pliki/image002.png" v:shapes="Obraz_x0020_2"><![endif]><!--[if gte vml 1]><v:shape
+ id="Obraz_x0020_3" o:spid="_x0000_i1025" type="#_x0000_t75" style='width:453.75pt;
+ height:234pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="zielona5_pliki/image003.png" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=605 height=312
+src="zielona5_pliki/image004.png" v:shapes="Obraz_x0020_3"><![endif]></span></p>
+
+</div>
+
+</body>
+
+</html>
